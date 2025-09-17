@@ -1,0 +1,62 @@
+:root{
+  --accent: #4e7c6c;
+  --gold: #bfa16c;
+  --bg: #0f1720;
+  --card: #0b1220;
+}
+
+body {
+  background: linear-gradient(180deg,#eef2f6 0%, #ffffff 100%);
+}
+
+.hero {
+  background: linear-gradient(90deg, rgba(78,124,108,0.06), rgba(191,161,108,0.03));
+}
+
+.skill-bar {
+  height:12px;
+  border-radius:8px;
+  overflow:hidden;
+  background:#e9ecef;
+}
+
+.skill-fill {
+  height:100%;
+  border-radius:8px;
+  transition:width 1s ease;
+}
+
+.project-card {
+  cursor:pointer;
+  transition:transform .18s ease, box-shadow .18s ease;
+  height: 100%;
+  width: 100%;
+}
+
+.project-card:hover {
+  transform:translateY(-6px);
+  box-shadow:0 10px 30px rgba(16,24,32,0.12);
+}
+
+.theme-dark {
+  background:#0b1220;
+  color:#e6eef6;
+}
+
+.theme-dark .card {
+  background:#0f1724;
+}
+
+.filter-btn.active {
+  box-shadow:inset 0 -3px 0 var(--accent);
+}
+
+footer {
+  padding:2rem 0;
+}
+
+.card-img-top {
+  height:200px;
+  width: 100%;
+  object-fit:cover;
+}
