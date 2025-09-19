@@ -24,25 +24,23 @@
           <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
           <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
           <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-          <li class="nav-item ms-2"><button id="themeToggle" class="btn btn-outline-secondary btn-sm">Dark</button></li>
         </ul>
       </div>
     </div>
   </nav>
 
   <!-- HERO -->
-  <header class="hero py-5">
-    <div class="container">
+  <header class="hero-section position-relative overflow-hidden py-5">
+    <div class="container position-relative" style="z-index:2;">
       <div class="row align-items-center">
-        <div class="col-lg-7">
-          <h1 class="display-5 fw-bold">Hello, I'm <span class="text-primary">Jarell Cyrus</span></h1>
-          <p class="lead">3rd Year IT Student • Web Developer</p>
-          <p>Creating responsive web experiences using HTML, CSS, Bootstrap and JavaScript. Check my projects below and contact me for collaborations.</p>
-          <a href="#projects" class="btn btn-primary me-2">View Projects</a>
-          <a href="#contact" class="btn btn-outline-primary">Contact Me</a>
+        <div class="col-lg-6 py-5">
+          <h1 class="display-4 fw-bold mb-3" style="font-family: 'Georgia', serif;">Hello, my name is<br>Jarell Cyrus</h1>
+          <p class="lead text-secondary mb-4">Creating responsive web experiences using HTML, CSS, Bootstrap and JavaScript. Check my projects below and contact me for collaborations.</p>
+          <a href="#projects" class="btn btn-warning fw-bold me-2 px-4">Projects</a>
+          <a href="https://www.linkedin.com/in/jarell-cyrus-paulite-8b7156362" class="btn btn-outline-dark px-4">LinkedIn</a>
         </div>
-        <div class="col-lg-5 text-center mt-4 mt-lg-0">
-          <img src="2x2.jpg" alt="avatar" class="rounded-circle img-fluid shadow-lg" style="max-width:240px;">
+        <div class="col-lg-6 text-center">
+          <img src="2x2.jpg" alt="avatar" class="hero-img img-fluid" style="max-width:340px;">
         </div>
       </div>
     </div>
@@ -58,7 +56,7 @@
             <p>I am a Bachelor of Science in Information Technology student with experience building web projects using Bootstrap, JavaScript, and MySQL. I enjoy turning ideas into real, working apps and improving user experience through clean design and accessible interfaces.</p>
             <ul>
               <li><strong>Education:</strong> Batangas State University — B.S. Information Technology</li>
-              <li><strong>Interests:</strong> Front-end development, UI/UX, automation</li>
+              <li><strong>Interests:</strong> Front-end and Back-end development, automation</li>
               <li><strong>Location:</strong> San Juan, Batangas, Philippines</li>
             </ul>
           </div>
@@ -98,84 +96,49 @@
 
       <!-- PROJECTS -->
       <section id="projects" class="mb-5">
-        <div class="d-flex align-items-center justify-content-between mb-3">
-          <h3 class="mb-0">Projects</h3>
-          <div>
-            <div class="btn-group" role="group" aria-label="filters">
-              <button class="btn btn-sm btn-outline-primary filter-btn active" data-filter="all">All</button>
-              <button class="btn btn-sm btn-outline-primary filter-btn" data-filter="web">Web</button>
-              <button class="btn btn-sm btn-outline-primary filter-btn" data-filter="ui">UI</button>
-              <button class="btn btn-sm btn-outline-primary filter-btn" data-filter="db">Database</button>
+        <h3 class="mb-4 text-center fw-bold">Projects</h3>
+        <div>
+          <div class="project-horizontal-card mb-4">
+            <img src="chooks.png" alt="project-image">
+            <div class="phc-body">
+              <h5 class="fw-bold">Employee Attendance and Status Management System</h5>
+              <p class="text-secondary">Stored procedures, role-based access.</p>
+              <a href="https://github.com/Asphyxia19/Employee-Attendance-and-Status-Management-System" class="btn btn-outline-dark btn-sm mt-2">View Project</a>
             </div>
           </div>
-        </div>
-
-        <div class="row g-3" id="projectsGrid">
-          <!-- Project card (repeatable) -->
-          <div class="col-md-6 col-lg-4 project-item" data-type="web">
-            <div class="card p-3 project-card" tabindex="0" data-bs-toggle="modal" data-bs-target="#projectModal" data-title="Online Bookstore" data-desc="A responsive bookstore with search, cart and admin dashboard." data-tech="HTML, CSS, Bootstrap, JS, MySQL">
-              <img src="chooks.png" class="card-img-top rounded" alt="project-image">
-              <div class="card-body">
-                <h5 class="card-title">Employee Attendance and Status Management System</h5>
-                <p class="card-text small text-muted">Stored procedures, role-based access. </p>
-              </div>
+          <div class="project-horizontal-card mb-4">
+            <img src="idk.png" alt="project-image">
+            <div class="phc-body">
+              <h5 class="fw-bold">Talent Force</h5>
+              <p class="text-secondary">Focus on accessibility and micro-interactions.</p>
+              <a href="https://github.com/rochellecastillo/OurFinalProject" class="btn btn-outline-dark btn-sm mt-2">View Project</a>
             </div>
           </div>
-
-          <div class="col-md-6 col-lg-4 project-item" data-type="ui">
-            <div class="card p-3 project-card" tabindex="0" data-bs-toggle="modal" data-bs-target="#projectModal" data-title="Portfolio Redesign" data-desc="UI/UX redesign for a student portfolio with interactive components." data-tech="Figma, HTML, CSS">
-              <img src="idk.png" class="card-img-top rounded" alt="project-image">
-              <div class="card-body">
-                <h5 class="card-title">Talent Force</h5>
-                <p class="card-text small text-muted">Focus on accessibility and micro-interactions.</p>
-              </div>
+          <div class="project-horizontal-card mb-4">
+            <img src="enroll.jpg" alt="project-image">
+            <div class="phc-body">
+              <h5 class="fw-bold">Console Based Student Enrollment and Registration system</h5>
+              <p class="text-secondary">Real-time data, student authentication, section assignments, and subject registration.</p>
+              <a href="https://github.com/Seanski29/Console-Based-Student-Enrollment-and-RegistrationSystem" class="btn btn-outline-dark btn-sm mt-2">View Project</a>
             </div>
           </div>
-
-          <div class="col-md-6 col-lg-4 project-item" data-type="db">
-            <div class="card p-3 project-card" tabindex="0" data-bs-toggle="modal" data-bs-target="#projectModal" data-title="Attendance System" data-desc="A web-based attendance system using stored procedures and MySQL." data-tech="PHP, MySQL">
-              <img src="enroll.jpg" class="card-img-top rounded" alt="project-image">
-              <div class="card-body">
-                <h5 class="card-title">Console Based Student Enrollment and Registration system</h5>
-                <p class="card-text small text-muted"> Real-time data, student authentication, section assignments, and subject registration.</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- add more projects as needed -->
         </div>
       </section>
 
       <!-- CONTACT -->
       <section id="contact" class="mb-5">
-        <h3>Contact</h3>
-        <div class="row">
-          <div class="col-md-6">
-            <form id="contactForm" class="card p-3 shadow-sm">
-              <div class="mb-3">
-                <label class="form-label">Name</label>
-                <input type="text" class="form-control" id="name" required>
-              </div>
-              <div class="mb-3">
-                <label class="form-label">Email</label>
-                <input type="email" class="form-control" id="email" required>
-              </div>
-              <div class="mb-3">
-                <label class="form-label">Message</label>
-                <textarea class="form-control" id="message" rows="4" required></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary">Send Message</button>
-              <div id="formAlert" class="mt-3" style="display:none"></div>
-            </form>
-          </div>
-          <div class="col-md-6">
-            <div class="card p-3 shadow-sm">
-              <h6>Connect</h6>
-              <p>LinkedIn: <a href="www.linkedin.com/in/jarell-cyrus-paulite-8b7156362">linkedin.com/in/jarell-cyrus</a></p>
-              <p>GitHub: <a href="https://github.com/cjajaaa">github.com/jarell</a></p>
-              <p>Download resume: <a href="Paulite, Jarell Cyrus P. CV.pdf">Resume (PDF)</a></p>
-            </div>
-          </div>
+        <h3 class="text-center mb-3">Contact Me</h3>
+        <p class="text-center mb-4">Feel free to reach out to me! You can connect with me on:</p>
+        <div class="d-flex justify-content-center gap-3">
+          <a href="https://www.linkedin.com/in/jarell-cyrus-paulite-8b7156362" target="_blank" class="btn btn-primary d-flex align-items-center gap-2">
+            <i class="bi bi-linkedin"></i> LinkedIn
+          </a>
+          <a href="https://github.com/cjajaaa" target="_blank" class="btn btn-dark d-flex align-items-center gap-2">
+            <i class="bi bi-github"></i> GitHub
+          </a>
+          <a href="mailto:sophiamaulion@gmail.com" class="btn btn-secondary d-flex align-items-center gap-2">
+            <i class="bi bi-envelope"></i> Email
+          </a>
         </div>
       </section>
     </div>
